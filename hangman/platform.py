@@ -32,7 +32,10 @@ GAME_ORDER = ['jellad', 'soz_zynjyry', 'yatkeslik', 'krosword', 'suysurme',
               'hero',
               # 2026-11-28: Topple! 3D table-clearing game. Launch counts
               # only — no scores, not in GameSession choices.
-              'topple']
+              'topple',
+              # 2026-12-15: Cubissimo 3D colour-shooter (key "cubepeel").
+              # Launch counts only, no scores, not in GameSession choices.
+              'cubepeel']
 PRIZES = {1: (10, 1000), 2: (7, 700), 3: (7, 700)}
 
 
